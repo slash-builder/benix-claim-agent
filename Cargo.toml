@@ -51,10 +51,9 @@ futures-util = "0.3"
 # Hearth pairing primitive (QR-48-50/QR-53/QR-231, F7 sealing) — depended on
 # as a library, not reimplemented. `pair_claim`/`PendingPairing::
 # wait_for_result` are the exact functions this crate calls; see
-# src/pairing.rs. Registry (not path), matching quickring/gateway's own
-# `fabric-kit = { version = "0.1", registry = "lockamy" }` declaration —
-# the same published crate, same pin shape, not a fork.
-fabric-kit = { version = "0.1", registry = "lockamy" }
+# src/pairing.rs. Published on crates.io as `slashbuilder-fabric-kit`
+# (library name `fabric_kit`), renamed back to `fabric-kit` here.
+fabric-kit = { package = "slashbuilder-fabric-kit", version = "0.1.1" }
 
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
